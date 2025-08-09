@@ -1,0 +1,6 @@
+cd /d D:\AMIT_AI\Grad_Proj\website
+
+"C:\Users\A&G Computer World\AppData\Roaming\Python\Python312\Scripts\streamlit.exe" run D:\AMIT_AI\Grad_Proj\website\app.py
+
+
+pip install inference-sdk --no-cache-dir --no-build-isolation --no-warn-script-location --user

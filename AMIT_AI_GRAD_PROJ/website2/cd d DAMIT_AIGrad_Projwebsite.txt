@@ -1,0 +1,18 @@
+to go to file location:
+cd /d D:\AMIT_AI\Grad_Proj\website2
+
+
+
+to run the file:
+"C:\Users\A&G Computer World\AppData\Roaming\Python\Python312\Scripts\streamlit.exe" run D:\AMIT_AI\Grad_Proj\website\app.py
+
+
+
+
+for dependencies:
+pip install streamlit ultralytics opencv-python-headless pillow seaborn
+
+
+
+
+pip install inference-sdk --no-cache-dir --no-build-isolation --no-warn-script-location --user
